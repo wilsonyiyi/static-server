@@ -5,6 +5,9 @@
 #!homepage=https://github.com/你的用户名/surge-modules
 
 [Rule]
+# cursor
+DOMAIN-SUFFIX,cursor.sh,SSRDOG
+
 # 常用国内域名直连
 DOMAIN-SUFFIX,baidu.com,DIRECT
 DOMAIN-SUFFIX,baidustatic.com,DIRECT
